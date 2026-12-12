@@ -1,0 +1,38 @@
+# Site MkDocs + thème Material, utilisé tel quel.
+# Seule personnalisation : couleurs des titres (docs/stylesheets/couleurs.css).
+site_name: Finances
+site_url: https://nuagerouge00.github.io/Finances_MkD/
+docs_dir: docs
+
+theme:
+  name: material
+  language: fr
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+
+extra_css:
+  - stylesheets/couleurs.css
+
+markdown_extensions:
+  - tables
+  - nl2br            # retour à la ligne simple = retour à la ligne (comme Obsidian)
+  - attr_list
+  - md_in_html
+  - admonition       # encadrés « > [!note] » d'Obsidian
+  - pymdownx.details
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+
+# --- navigation générée ---
+nav:
+  - Accueil: index.md
+  - "Action 2027":
+      - Action_2027/1_Short_list_ESG_2027.md
+      - Action_2027/2_Etude_detaillee_produits_2027.md
+      - Action_2027/3_Comparaison_garanti_Prefon_MAIF_2027.md
