@@ -9,6 +9,7 @@ Chapitres 1-2 : les **acteurs**. Chapitre 3 : un **premier tamis des produits**,
 Les financements participatifs et les coopératives sont dans une note séparée : Impact_direct_2027.
 
 **Lecture des colonnes**
+
 - *Conviction ESG* : jusqu'où l'engagement va réellement dans le métier de l'acteur.
 - *Risque de greenwashing* : Très faible / Faible / Modéré / Élevé.
 - *Taille / solidité* : poids financier et capacité à durer (★ = très petit ou fragile, ★★★★★ = grand groupe très solide). La colonne suivante explique la note.
@@ -101,6 +102,7 @@ Limites : plusieurs maillons de la chaîne n'ont aucune contrainte ESG forte, et
 **Avis du premier tamis** : ✅ **à creuser** · 🔍 **à vérifier** (info manquante ou contradictoire) · ❌ **écarté** (avec la raison).
 
 !!! warning "Ce que le tamis a révélé sur tous les assureurs"
+
     - **Les rétrocessions sont partout**, y compris chez les mutualistes : sur les fonds actions, l'assureur et le distributeur récupèrent environ 0,65-0,70 % par an chez MAIF et UMR, et jusqu'à 0,90-1,03 % chez MGEN Épargne Vie. L'idée d'UC « sans rétrocessions » chez VYV/MGEN est **démentie** par le propre tableau des frais du contrat.
     - **Les frais d'entrée sont concentrés sur les PER** (2 à 2,5 %), alors que l'assurance-vie MAIF et les contrats Goodvest / Green-Got n'en ont aucun.
     - **Les fonds actifs labellisés coûtent 1,3 à 1,7 % par an**, en plus des frais de l'enveloppe. C'est le prix de l'ESG « clé en main » ; il faudra le comparer à une solution ETF (voir § 3.4).
@@ -177,6 +179,7 @@ Mis à jour après l'étude détaillée : [Etude_detaillee_produits_2027](../Act
 
 ---
 ## 5. Corrections par rapport à l'ancienne short-list
+
 - **Doublons** : Green-Got apparaissait deux fois ; le groupe VYV trois fois (VYV, MGEN, UMR). Désormais une ligne par acteur, avec le groupe indiqué.
 - **UMR** était rangée dans « syndicats et mutuelles pro » : c'est un assureur du groupe VYV (correction déjà faite dans le chapitre 10, non reportée dans la short-list).
 - **MGEN Épargne Vie** : l'assureur est MUTEX (VYV), et non MAIF Vie.
@@ -187,6 +190,7 @@ Mis à jour après l'étude détaillée : [Etude_detaillee_produits_2027](../Act
 
 ---
 ## 6. Points à vérifier avant le choix final
+
 - [ ] MAIF assurance-vie : confirmer le passage des frais d'enveloppe de 0,60 % à 0,80 % ; PER MAIF : les 2,40 % sur versement sont-ils toujours en vigueur en 2026 ?
 - [ ] MGEN Épargne Vie : taux 2025 officiel du fonds euros.
 - [ ] UMR PERIVIE : frais sur versement réellement appliqués (« 2,5 % maximum ») et liste des UC.
@@ -199,6 +203,7 @@ Mis à jour après l'étude détaillée : [Etude_detaillee_produits_2027](../Act
 
 ---
 ## Sources
+
 - Goodvest : [comparateurbanque.com – Goodvest 2026](https://www.comparateurbanque.com/meilleurs-placements/assurance-vie/goodvest-2026-signal-fort-fondateur/) · [tech.eu – levée de 12 M€](https://tech.eu/2025/09/24/goodvest-raises-eur12m-to-expand-economic-and-social-impact-offerings/) · [B Corp – Goodvest](https://www.bcorporation.net//en-us/find-a-b-corp/company/goodvest)
 - Green-Got : [clubic – avis 2026](https://www.clubic.com/avis-613165-avis-green-got-2026-la-neobanque-verte-tient-elle-ses-promesses.html) · [plateya – Green-Got 2026](https://www.plateya.fr/blog/detail/green-got-mission-differences-et-tarifs-2026) · DIC « Green-Got Sustainable Future » (pièces jointes)
 - Helios / Younited : [Younited – finalisation du rachat](https://younited.com/group/en/pressroom/younited-and-helios-sign-share-purchase-agreement-to-finalize-strategic-acquisition/) · [Moneyvox – rachat](https://www.moneyvox.fr/banque-en-ligne/actualites/103354/younited-specialiste-du-credit-a-la-consommation-s-offre-la-neobanque-verte-helios)

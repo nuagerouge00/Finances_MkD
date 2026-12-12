@@ -12,6 +12,7 @@ Documents utilisés : `pieces_jointes_2027` (voir Inventaire_pieces_jointes_2027
 **Hypothèses de travail** : un horizon de **15 ans** pour le PER et de **10 ans** pour l'assurance-vie, à ajuster.
 
 **Points de départ** :
+
 - **Versements annuels** ; horizons et montants à fixer plus tard.
 - **Part garantie / actions** : pas encore décidée, elle fait partie de la réflexion.
 - **Gestion** : pilotée ou libre, éventuellement en gérant soi-même une partie. **Pouvoir changer de formule** devient donc un critère (voir § C).
@@ -20,6 +21,7 @@ Documents utilisés : `pieces_jointes_2027` (voir Inventaire_pieces_jointes_2027
 # Partie A — Les PER
 
 ### Ce qu'il faut garder en tête
+
 - **L'avantage fiscal est le même partout** (déduction au taux marginal d'imposition). Ce qui différencie les PER, ce sont les frais, le fonds euros, la qualité ESG et la forme de sortie.
 - **Un PER est transférable** vers un autre PER. Le choix n'est pas définitif, mais chaque transfert coûte de 0 à 1 % selon le contrat.
 - **Les frais sur versement pèsent lourd** : 2,5 % prélevés à l'entrée, c'est presque un an de rendement d'un fonds euros.
@@ -137,6 +139,7 @@ Contrat collectif souscrit par l'association GERP Futurs Solidaires auprès de *
 | *Référence : PER en ligne en ETF* (hors liste) | 6 % − 0,70 % | *23 240 €* |
 
 **Lecture** :
+
 - **Côté fonds euros**, l'UMR reste devant malgré ses frais d'entrée, tant que son taux garde ~1 point d'avance sur la MAIF.
 - **Côté actions**, l'absence de frais d'entrée et des frais tout compris plus bas placent Goodvest devant. MAIF arrive juste derrière si les frais d'entrée sont supprimés ; l'UMR est dernière.
 - **Le prix de l'ESG « clé en main »** par rapport à des ETF en ligne : environ 2 000 à 3 500 € sur 15 ans pour 15 000 € versés.
@@ -166,6 +169,7 @@ L'option 1 est la plus simple pour démarrer sans savoir encore quelle part gard
 # Partie B — Les assurances-vie
 
 ### Ce qu'il faut garder en tête
+
 - **Disponible à tout moment** (rachat), contrairement au PER. Fiscalité allégée après **8 ans** : prendre date tôt compte plus que le contenu de départ.
 - **Transmission** : jusqu'à 152 500 € par bénéficiaire hors succession pour les versements faits avant 70 ans.
 - **Pas transférable** d'un assureur à l'autre : un contrat qu'on quitte doit être racheté (avec la fiscalité). Le choix de l'assureur engage davantage qu'avec un PER.
@@ -268,6 +272,7 @@ Deux contrats au choix, tous deux en gestion pilotée.
 **Sans assurance-vie existante** : le compteur fiscal des 8 ans part de la **date du premier versement**, pas du montant. Ouvrir dès que possible un contrat **chacun**, même avec une petite somme, fait gagner du temps sans engager la stratégie : on choisira la gestion et les montants plus tard.
 
 **Pour gérer une partie soi-même** :
+
 - **MAIF + Goodvest** : un contrat MAIF en gestion libre et un contrat Goodvest piloté. On compare les deux en vrai, et on fait varier les versements annuels selon le temps qu'on a.
 - **MAIF seul** : on change de mode sans frais quand on veut, mais c'est tout le contrat qui bascule.
 
@@ -290,11 +295,13 @@ Deux contrats au choix, tous deux en gestion pilotée.
 
 ---
 ## Questions ouvertes
+
 - [ ] **Horizons et montants annuels**, par personne : plus tard.
 - [ ] **Part garantie / part actions** : à construire ; la comparaison Préfon / fonds euros MAIF est dans [Comparaison_garanti_Prefon_MAIF_2027](../Action_2027/3_Comparaison_garanti_Prefon_MAIF_2027.md).
 - [ ] **Temps de gestion** : commencer piloté et basculer en libre plus tard, ou ouvrir d'emblée deux contrats ?
 
 ## Documents à obtenir pour finaliser
+
 - [ ] MAIF : confirmation écrite du 0 % de frais sur versement du PER ; confirmation des 0,80 % sur l'assurance-vie.
 - [ ] UMR : notice PERIVIE et liste des UC en vigueur ; communiqué officiel des taux 2022-2025.
 - [ ] Goodvest : notices, tableaux des frais et conditions de Vertessima / Objectif Climat (PER et assurance-vie).
@@ -302,6 +309,7 @@ Deux contrats au choix, tous deux en gestion pilotée.
 
 ---
 ## Sources
+
 - Documents officiels (`pieces_jointes_2027`) : notice PER MAIF 2026 et tableau des frais du 02/06/2026 ; notice et tableau des frais ARS (06/2026) ; communiqués des taux MAIF 2024 et 2025 ; notice et frais PER Individuel UMR ; notice 01/2026, brochure et frais Retraite en points ; notice Préfon-Retraite 2026 ; tableau des frais GG Planet (Generali, 08/2026) ; fiche produit, flyer et tableau des frais MGEN Épargne Vie.
 - MAIF PER 0 % : [Votre épargne 2026 (maif.fr)](https://www.maif.fr/votre-epargne-2026-assurance-vie-et-epargne-retraite) · [Boursedescrédits – PER MAIF](https://www.boursedescredits.com/guide-maif-per-responsable-solidaire-avis-frais-supports-conditions-sortie-6605.php)
 - UMR : [Francetransactions – Perivie (historique des taux)](https://www.francetransactions.com/per-plan-epargne-retraite-206/peri-per-individuel/perivie-umr.html) · [Profession CGP – fonds euros 2025](https://www.professioncgp.com/article/les-acteurs/actu/fonds-euros-des-taux-compris-entre-2-70-et-3-40.html)

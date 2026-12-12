@@ -44,6 +44,7 @@ Cette rente est **garantie dès le versement**, en valeur 2026, puis elle peut m
 Trois âges de départ, pour couvrir plusieurs situations. Calcul avant impôt, avantage fiscal identique des deux côtés.
 
 **Hypothèses** :
+
 - **Préfon** :
   - valeurs 2026 ;
   - capital revalorisé à 3 % par an ;
@@ -61,6 +62,7 @@ Trois âges de départ, pour couvrir plusieurs situations. Calcul avant impôt, 
 | 55 ans | 9 000 € | 10 360 € | 10 490 € | 345 € / **380 €** | ~330 € |
 
 **Lecture** :
+
 - **En capital, match nul** : l'écart (≈ 1,5 %) vient des 1 % de frais d'entrée Préfon. Si la MAIF ne supprime finalement pas ses frais d'entrée (2,20 %), Préfon passe devant.
 - **En rente, Préfon n'est pas forcément devant**. Si la valeur du point stagne, la MAIF fait un peu mieux. Si elle progresse comme par le passé, Préfon donne 10 à 15 % de rente en plus. Le taux de conversion MAIF est l'inconnue décisive. Pour un début à 45 ans : en dessous de **2,85 %**, Préfon gagne dans les deux scénarios ; au-dessus de **3,5 %**, la MAIF gagne dans les deux. Pour un début à 55 ans, ces seuils montent à 3,3 % et 3,7 %, car les versements tardifs ont moins de temps pour profiter des intérêts du fonds euros.
 - **Après la liquidation**, la rente Préfon a historiquement battu l'inflation. Celle de la MAIF dépendra de ses résultats futurs.
@@ -85,12 +87,14 @@ Trois âges de départ, pour couvrir plusieurs situations. Calcul avant impôt, 
 - **Combinaison possible** : MAIF pour la souplesse (garanti + actions), Préfon pour un « socle de rente ». La part de chacun se décidera avec vos montants annuels.
 
 ## 5. À obtenir pour trancher
+
 - [ ] **MAIF** : le taux de conversion en rente à 62, 64 et 67 ans (rente non réversible, puis réversible à 60 %), et l'historique de revalorisation des rentes en cours.
 - [ ] **Préfon** : simulation dans l'espace client selon l'âge exact de chacun ; historique de la valeur d'achat du point (si elle monte plus vite que la valeur de service, la rente par euro versé baisse).
 - [ ] Votre âge de départ envisagé : il change les coefficients des deux côtés.
 
 ---
 ## Sources
+
 - Notice Préfon-Retraite 2026 (`pieces_jointes_2027/Prefon`) : coefficients d'âge (annexe 1), coefficients d'anticipation et d'ajournement (art. 5.2.1), valeur de transfert (art. 8.2).
 - Notice PER MAIF 2026 (`pieces_jointes_2027/MAIF/PER_MAIF`) : formules de rente ; communiqué des taux MAIF 2025.
 - [Préfon – la solution Préfon-Retraite](https://www.prefon.fr/ma-retraite-de-fonctionnaire/la-solution-prefon-retraite.html) : valeurs du point 2026, +3,20 % sur le capital, couverture à 141,5 %, rente +116 % depuis 1990.
