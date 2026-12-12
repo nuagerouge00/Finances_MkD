@@ -1,0 +1,7 @@
+/* Couleurs des titres H1 à H6 (palette reprise de Phinances) */
+.md-typeset h1 { color: #2563eb; }  /* bleu   */
+.md-typeset h2 { color: #16a34a; }  /* vert   */
+.md-typeset h3 { color: #dc2626; }  /* rouge  */
+.md-typeset h4 { color: #ea580c; }  /* orange */
+.md-typeset h5 { color: #ca8a04; }  /* or     */
+.md-typeset h6 { color: #92400e; }  /* marron */
